@@ -305,6 +305,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "C_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_1_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3558,7 +3713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "007ce078-496d-4534-ab23-37db9b5e67a6")
-		(property "Reference" "C?"
+		(property "Reference" "C2"
 			(at 68.072 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3578,7 +3733,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 67.0052 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3631,7 +3786,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -3649,9 +3804,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0709871f-a5e2-47da-9caa-b8e12bbf2818")
-		(property "Reference" "C?"
+		(property "Reference" "C14"
 			(at 158.75 120.65 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3662,7 +3816,6 @@
 		)
 		(property "Value" "1u"
 			(at 158.75 123.19 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3671,7 +3824,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.56 127.3048 0)
 			(hide yes)
 			(show_name no)
@@ -3724,7 +3877,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -3743,7 +3896,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "084d8010-c456-469f-9b9c-67b757ff1466")
-		(property "Reference" "D?"
+		(property "Reference" "D4"
 			(at 116.84 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3766,7 +3919,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 119.38 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -3819,7 +3972,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -3836,7 +3989,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a396c03-4356-452f-b312-f221c13c5949")
-		(property "Reference" "U?"
+		(property "Reference" "U3"
 			(at 78.994 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3856,7 +4009,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
 			(at 83.82 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3916,7 +4069,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "U?")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -3935,7 +4088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bb8d670-5287-448f-875b-f41cfe056a15")
-		(property "Reference" "D?"
+		(property "Reference" "D12"
 			(at 162.56 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,7 +4111,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 165.1 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4011,7 +4164,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -4029,9 +4182,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d0969b5-f286-4b21-a4e2-0e371cbd441e")
-		(property "Reference" "C?"
+		(property "Reference" "C11"
 			(at 135.89 120.65 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4042,7 +4194,6 @@
 		)
 		(property "Value" "1u"
 			(at 135.89 123.19 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4051,7 +4202,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 139.7 127.3048 0)
 			(hide yes)
 			(show_name no)
@@ -4104,7 +4255,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -4122,7 +4273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0eaa8bc2-6521-43e5-89f7-359eaf8673be")
-		(property "Reference" "C?"
+		(property "Reference" "C18"
 			(at 191.77 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4142,7 +4293,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 195.58 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -4195,7 +4346,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -4213,7 +4364,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0fa002fa-0591-4a21-b198-16e797b3742f")
-		(property "Reference" "R?"
+		(property "Reference" "R28"
 			(at 102.87 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4235,7 +4386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 98.552 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4277,7 +4428,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "R?")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -4296,7 +4447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d1c2aa6-3609-4b27-adc7-455d3973ca58")
-		(property "Reference" "D?"
+		(property "Reference" "D2"
 			(at 104.14 133.0324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4319,7 +4470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 106.68 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4372,7 +4523,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -4468,7 +4619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23253551-13f4-4cac-b5c3-7ccd177c8c16")
-		(property "Reference" "C?"
+		(property "Reference" "C7"
 			(at 111.76 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +4641,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 116.5352 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -4543,7 +4694,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -4561,7 +4712,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2572c361-e533-427a-a8d3-710d1e386ac1")
-		(property "Reference" "D?"
+		(property "Reference" "D15"
 			(at 190.5 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4584,7 +4735,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 187.96 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4637,7 +4788,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -4655,7 +4806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "259c29bb-f90d-432c-a47d-6f5fcb5b7d48")
-		(property "Reference" "D?"
+		(property "Reference" "D7"
 			(at 144.78 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4678,7 +4829,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 142.24 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4731,7 +4882,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -4748,7 +4899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29804cb8-ce5c-4beb-8fc1-6ba48623d8ab")
-		(property "Reference" "C?"
+		(property "Reference" "C3"
 			(at 88.392 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4768,7 +4919,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 87.3252 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4821,7 +4972,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -4839,7 +4990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "349dabb6-2921-4bf5-a411-ea5f80e99a2e")
-		(property "Reference" "C?"
+		(property "Reference" "C15"
 			(at 168.91 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +5010,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 172.72 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -4912,7 +5063,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -5008,7 +5159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39c6484c-9608-4594-af70-b280e5cff3c5")
-		(property "Reference" "D?"
+		(property "Reference" "D3"
 			(at 121.92 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +5182,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 119.38 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5084,7 +5235,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5102,7 +5253,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a997770-d266-4ea5-a112-fd75d7c68168")
-		(property "Reference" "RV?"
+		(property "Reference" "RV4"
 			(at 85.09 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5273,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296Y_Vertical"
 			(at 85.09 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5200,7 +5351,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "RV?")
+					(reference "RV4")
 					(unit 1)
 				)
 			)
@@ -5219,7 +5370,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4417db43-6cc9-44e1-99ca-e3d309d85443")
-		(property "Reference" "D?"
+		(property "Reference" "D18"
 			(at 195.58 133.0324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5242,7 +5393,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 198.12 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5295,7 +5446,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -5314,7 +5465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4860039e-9f0b-4e42-8b62-d934c5b845f2")
-		(property "Reference" "D?"
+		(property "Reference" "D8"
 			(at 139.7 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5337,7 +5488,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 142.24 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5390,7 +5541,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -5408,7 +5559,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4abe16ef-7baf-440e-927b-0f806ff0ff8c")
-		(property "Reference" "C?"
+		(property "Reference" "C8"
 			(at 123.19 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5428,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -5481,7 +5632,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -5499,7 +5650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f8d89c8-4684-4d5f-871f-f8cab1672dfb")
-		(property "Reference" "C?"
+		(property "Reference" "C9"
 			(at 123.19 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5519,7 +5670,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127 141.9352 0)
 			(hide yes)
 			(show_name no)
@@ -5572,7 +5723,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5668,7 +5819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5417ccfc-5729-420f-a3f4-53e87d9d584c")
-		(property "Reference" "C?"
+		(property "Reference" "C16"
 			(at 168.91 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5839,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 172.72 141.9352 0)
 			(hide yes)
 			(show_name no)
@@ -5741,7 +5892,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -5759,7 +5910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5427f22c-a97f-45df-b8f6-a5c678e0aca6")
-		(property "Reference" "D?"
+		(property "Reference" "D17"
 			(at 200.66 120.9674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5782,7 +5933,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 198.12 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5835,7 +5986,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -5853,7 +6004,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6469d7d4-3152-46b9-894a-ec9d326c1477")
-		(property "Reference" "D?"
+		(property "Reference" "D9"
 			(at 154.94 120.9674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5876,7 +6027,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 152.4 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5929,7 +6080,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -5947,7 +6098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6dbaad55-a47d-4771-b298-08446835aa63")
-		(property "Reference" "R?"
+		(property "Reference" "R27"
 			(at 71.12 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,7 +6120,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 66.802 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -6011,7 +6162,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "R?")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -6030,7 +6181,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79abd16c-20bc-4634-84a1-26388a1eee59")
-		(property "Reference" "D?"
+		(property "Reference" "D20"
 			(at 208.28 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6053,7 +6204,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 210.82 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6106,7 +6257,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -6125,7 +6276,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8241bc28-952b-445a-9d82-7bddb923b9d9")
-		(property "Reference" "D?"
+		(property "Reference" "D10"
 			(at 149.86 133.0324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,7 +6299,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 152.4 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6201,7 +6352,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -6219,7 +6370,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ef97618-46ba-4c31-9886-65bdd620c498")
-		(property "Reference" "C?"
+		(property "Reference" "C10"
 			(at 134.62 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6241,7 +6392,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 129.8448 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6294,7 +6445,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6312,9 +6463,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "965f312f-9749-4094-a343-b904aaaabeb6")
-		(property "Reference" "C?"
+		(property "Reference" "C17"
 			(at 181.61 120.65 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6325,7 +6475,6 @@
 		)
 		(property "Value" "1u"
 			(at 181.61 123.19 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6334,7 +6483,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 185.42 127.3048 0)
 			(hide yes)
 			(show_name no)
@@ -6387,7 +6536,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -6405,7 +6554,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3048b54-a581-41fc-bbb8-9aded4159469")
-		(property "Reference" "D?"
+		(property "Reference" "D1"
 			(at 109.22 120.9674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6428,7 +6577,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6481,7 +6630,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -6499,7 +6648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a323401b-2a77-40b3-84a8-3db3d16d1c7e")
-		(property "Reference" "D?"
+		(property "Reference" "D5"
 			(at 132.08 120.9674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +6671,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 129.54 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6575,7 +6724,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -6593,7 +6742,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a55ac9e8-06f0-4c16-b833-e5bf37e5595c")
-		(property "Reference" "U?"
+		(property "Reference" "U4"
 			(at 220.5833 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6615,7 +6764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_Socket"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 218.44 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6678,7 +6827,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "U?")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -6774,7 +6923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5fd7f2f-2015-40ff-8fa0-8cc0fcf53769")
-		(property "Reference" "C?"
+		(property "Reference" "C19"
 			(at 191.77 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6794,7 +6943,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 195.58 141.9352 0)
 			(hide yes)
 			(show_name no)
@@ -6847,7 +6996,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -6943,7 +7092,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7158a2b-0393-491f-bd39-e77dbd4b4df5")
-		(property "Reference" "U?"
+		(property "Reference" "U2"
 			(at 76.2 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7008,7 +7157,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "U?")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -7026,7 +7175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b796375b-8890-4ffa-bdb7-a02008328f51")
-		(property "Reference" "C?"
+		(property "Reference" "C4"
 			(at 100.33 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7046,7 +7195,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 104.14 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -7099,7 +7248,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -7117,7 +7266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbac30aa-4fe0-4ee1-b485-92487fbe853f")
-		(property "Reference" "D?"
+		(property "Reference" "D11"
 			(at 167.64 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7140,7 +7289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 165.1 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7193,7 +7342,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -7211,7 +7360,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd9bf9d5-f2a8-43eb-8a0d-0c487ba9cdaf")
-		(property "Reference" "C?"
+		(property "Reference" "C12"
 			(at 146.05 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +7380,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 149.86 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -7284,7 +7433,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -7301,7 +7450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1510df9-bdbe-490c-86e8-46f97a379043")
-		(property "Reference" "C?"
+		(property "Reference" "C5"
 			(at 100.33 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7321,7 +7470,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 96.52 141.9352 0)
 			(hide yes)
 			(show_name no)
@@ -7374,7 +7523,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7469,7 +7618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce5485fe-3582-4cdb-84c3-a5904b6b202b")
-		(property "Reference" "U?"
+		(property "Reference" "U3"
 			(at 110.49 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7489,7 +7638,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
 			(at 115.57 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7549,7 +7698,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "U?")
+					(reference "U3")
 					(unit 2)
 				)
 			)
@@ -7568,7 +7717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cea45604-bb65-423d-8bcd-6f4452e58579")
-		(property "Reference" "D?"
+		(property "Reference" "D14"
 			(at 172.72 133.0324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7591,7 +7740,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 175.26 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7644,7 +7793,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -7661,7 +7810,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cef3e07f-febc-4e91-92fb-14a39b278452")
-		(property "Reference" "U?"
+		(property "Reference" "U3"
 			(at 119.38 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7681,7 +7830,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
 			(at 124.46 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7741,7 +7890,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "U?")
+					(reference "U3")
 					(unit 3)
 				)
 			)
@@ -7760,7 +7909,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d597779d-29f9-41d9-8eea-2373cd24c1a2")
-		(property "Reference" "D?"
+		(property "Reference" "D6"
 			(at 127 133.0324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +7932,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 129.54 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7836,7 +7985,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -7854,7 +8003,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9365b5d-d66b-43c2-ac35-fbd0d6436ce9")
-		(property "Reference" "D?"
+		(property "Reference" "D13"
 			(at 177.8 120.9674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +8026,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 175.26 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7930,7 +8079,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -8025,7 +8174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9814420-641c-40bb-bbc4-81ef44f0eb44")
-		(property "Reference" "C?"
+		(property "Reference" "C13"
 			(at 146.05 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8045,7 +8194,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 142.24 141.9352 0)
 			(hide yes)
 			(show_name no)
@@ -8098,7 +8247,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8116,7 +8265,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb8f387d-46f7-43cf-a295-5e35443daae4")
-		(property "Reference" "C?"
+		(property "Reference" "C20"
 			(at 204.47 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8136,7 +8285,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 208.28 127.3048 0)
 			(hide yes)
 			(show_name no)
@@ -8189,7 +8338,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -8285,7 +8434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef70f391-68a3-4b1a-9ab2-f08219c215ce")
-		(property "Reference" "D?"
+		(property "Reference" "D19"
 			(at 213.36 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8308,7 +8457,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8361,13 +8510,14 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D19")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
+		(lib_name "C_1")
 		(lib_id "Device:C")
 		(at 113.03 128.27 90)
 		(unit 1)
@@ -8379,9 +8529,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2358ae8-5583-4efd-89be-387540e8d2d2")
-		(property "Reference" "C?"
+		(property "Reference" "C6"
 			(at 113.03 120.65 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8392,7 +8541,6 @@
 		)
 		(property "Value" "1u"
 			(at 113.03 123.19 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8401,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 116.84 127.3048 0)
 			(hide yes)
 			(show_name no)
@@ -8454,7 +8602,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "C?")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -8473,7 +8621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5ff9fc1-01e8-4ced-a383-360a022df874")
-		(property "Reference" "D?"
+		(property "Reference" "D16"
 			(at 185.42 133.6674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8496,7 +8644,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 187.96 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8549,7 +8697,7 @@
 		(instances
 			(project "SDDBias"
 				(path "/f8d8445d-b71d-4fcf-ba66-0ba510064a05/d7695f60-fc36-4a4a-adef-10e01cd98191"
-					(reference "D?")
+					(reference "D16")
 					(unit 1)
 				)
 			)
