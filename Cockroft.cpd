@@ -1,0 +1,47 @@
+'<h3>Cockroft Voltage multiplier single cell</h3>
+V_in = 24V
+V_d = 0.3V
+
+C = 100nF
+
+V_Out = -V_in + 2*V_d
+
+Ripple = 3%
+V_loss(x) = V_Out*x
+
+V_C1 = V_in - V_d
+E_C1 = 0.5*C*(V_C1)^2|μJ
+E_dC1(x) = 0.5*C*(V_loss(x))^2|μJ
+E_dD1(x) = C*(abs(V_loss(x)))*V_d|μJ
+E_loss1(x) = E_dC1(x) + E_dD1(x)
+
+V_C2 = V_C1 - V_d
+E_C2 = 0.5*C*(V_C2)^2|μJ
+E_dC2(x) = 0.5*C*(V_loss(x))^2|μJ
+E_dD2(x) = E_dD1(x)
+
+E_loss2(x) = E_dD2(x) + E_dC2(x)
+E_lost(x) = E_loss1(x) + E_loss2(x)
+
+E_out(x) = 0.5*(V_C2^2 - (V_C2 + V_loss(x))^2)*C|μJ
+η(x) = E_out(x)/(E_out(x) + E_lost(x))|%
+
+f_s = 30kHz
+Pout(x) = E_out(x)*f_s|W
+P_diss(x) = E_lost(x)*f_s|W
+
+'<h3>Scale up to several cells</h3>
+N_stages = 6
+η_tot(x) = η(x)^N_stages
+Vout_tot = -(V_in - 2*V_d)*N_stages
+Iout(x) = Pout(x)/Vout_tot|mA
+
+E_loss2(Ripple)
+η_tot(Ripple)
+Vout_tot
+Iout(Ripple)
+Pout(Ripple)
+
+$Plot{η(x) @ x = 0 : 1}
+$Plot{η_tot(x) @ x = 0 : 1}
+$Plot{Iout(x) @ x = 0 : 1}
